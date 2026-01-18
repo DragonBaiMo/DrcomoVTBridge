@@ -1,0 +1,52 @@
+# DrcomoVTP 配置文件
+# 跨服传送插件 - Velocity 端
+
+plugin:
+  id: "drcomovtp"
+  channel: "drcomo:vtp"
+
+# 调试配置
+debug:
+  # 日志级别: OFF, ERROR, WARN, INFO, DEBUG, TRACE
+  level: "INFO"
+
+# 超时配置 (毫秒)
+timeout:
+  # 等待服务器连接的时间
+  connect_ms: 5000
+  # 等待传送完成的时间
+  tp_ms: 3000
+
+# 失败回退配置
+fallback:
+  # 默认回退服务器
+  server: "hub"
+  # 失败时返回原服务器 (建议关闭，避免传送成功后又被拉回)
+  on_fail_return_origin: false
+
+# 安全配置
+security:
+  # HMAC 密钥 (64 个十六进制字符 = 32 字节)
+  # 重要: 生产环境请务必更改为随机值!
+  # 必须与 Bridge 端配置完全一致
+  hmac_secret_hex: "0000000000000000000000000000000000000000000000000000000000000000"
+  # 允许的时间戳偏差 (毫秒)
+  timestamp_window_ms: 10000
+  # Nonce 缓存容量 (防重放攻击)
+  nonce_cache_size: 5000
+
+# 功能开关
+features:
+  # where 命令返回精确坐标
+  where_return_exact_location: true
+  # 启用审计日志
+  audit_enabled: true
+  # 新请求时取消之前的待处理请求
+  cancel_previous_on_new_request: true
+
+# 服务器限制
+restrictions:
+  # 允许传送的服务器列表 (留空表示允许所有服务器)
+  allowed_servers: []
+  # 拥有这些权限的玩家不能被作为目标
+  deny_targets_with_permission: []

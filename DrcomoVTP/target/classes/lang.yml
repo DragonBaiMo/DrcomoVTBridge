@@ -1,0 +1,72 @@
+# DrcomoVTP Language Configuration
+# Supports MiniMessage format
+
+prefix: "<gradient:#00d4ff:#00ff88>[VTP]</gradient> "
+
+# Command messages
+command:
+  no_permission: "<red>You don't have permission to use this command.</red>"
+  player_only: "<red>This command can only be used by players.</red>"
+  usage: "<gray>Usage: <yellow>/drcomovtp <tp|here|where|reload|debug></yellow></gray>"
+  unknown_subcommand: "<red>Unknown subcommand: <white>{0}</white></red>"
+
+# Player messages
+player:
+  not_found: "<red>Player <white>{0}</white> not found.</red>"
+  not_online: "<red>Player <white>{0}</white> is not online.</red>"
+  is_protected: "<red>Player <white>{0}</white> is protected and cannot be targeted.</red>"
+  same_player: "<red>You cannot target yourself.</red>"
+
+# Teleport messages
+tp:
+  start: "<gray>Teleporting to <white>{0}</white>...</gray>"
+  connecting: "<gray>Connecting to server <white>{0}</white>...</gray>"
+  success: "<green>Successfully teleported to <white>{0}</white>.</green>"
+  failed: "<red>Failed to teleport: <white>{0}</white></red>"
+  timeout: "<red>Teleport request timed out.</red>"
+  cancelled: "<yellow>Teleport request was cancelled.</yellow>"
+
+# Here (summon) messages
+here:
+  start: "<gray>Summoning <white>{0}</white> to your location...</gray>"
+  success: "<green>Successfully summoned <white>{0}</white>.</green>"
+  failed: "<red>Failed to summon player: <white>{0}</white></red>"
+  target_notify: "<gray>You have been summoned by <white>{0}</white>.</gray>"
+
+# Where messages
+where:
+  querying: "<gray>Querying location of <white>{0}</white>...</gray>"
+  result: "<green><white>{0}</white> is at <white>{1}</white> ({2}, {3}, {4})</green>"
+  result_simple: "<green><white>{0}</white> is on server <white>{1}</white>.</green>"
+  failed: "<red>Failed to query location: <white>{0}</white></red>"
+
+# Reload messages
+reload:
+  start: "<gray>Reloading configuration...</gray>"
+  success: "<green>Configuration reloaded successfully.</green>"
+  failed: "<red>Failed to reload configuration: <white>{0}</white></red>"
+
+# Debug messages
+debug:
+  current_level: "<gray>Current debug level: <white>{0}</white></gray>"
+  set_level: "<green>Debug level set to <white>{0}</white>.</green>"
+  invalid_level: "<red>Invalid debug level. Valid levels: OFF, ERROR, WARN, INFO, DEBUG, TRACE</red>"
+
+# Error reason codes
+reason:
+  ok: "Success"
+  offline: "Target player is offline"
+  server_down: "Target server is unavailable"
+  timeout: "Request timed out"
+  no_permission: "Permission denied"
+  world_blocked: "Target world is restricted"
+  unsafe_location: "Target location is unsafe"
+  bridge_not_ready: "Bridge plugin is not ready"
+  internal_error: "Internal error occurred"
+  unknown: "Unknown error"
+
+# Server messages
+server:
+  not_allowed: "<red>Server <white>{0}</white> is not in the allowed list.</red>"
+  not_found: "<red>Server <white>{0}</white> does not exist.</red>"
+  connection_failed: "<red>Failed to connect to server <white>{0}</white>.</red>"

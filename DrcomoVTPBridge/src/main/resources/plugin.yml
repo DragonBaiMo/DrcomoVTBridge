@@ -1,0 +1,22 @@
+name: DrcomoVTPBridge
+version: '${project.version}'
+main: cn.drcomo.vtpbridge.DrcomoVTPBridge
+api-version: '1.18'
+description: Bukkit-side bridge for DrcomoVTP cross-server teleport system
+authors:
+  - Drcomo
+website: https://github.com/drcomo
+
+depend:
+  - DrcomoCoreLib
+
+softdepend:
+  - PlaceholderAPI
+
+permissions:
+  drcomovtp.admin:
+    description: Allows access to DrcomoVTP admin features
+    default: op
+  drcomovtp.bypass.restriction:
+    description: Bypass world and region restrictions
+    default: op

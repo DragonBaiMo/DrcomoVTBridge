@@ -1,0 +1,30 @@
+# DrcomoVTPBridge 语言文件
+
+# 消息前缀
+prefix: "&8[&6DrcomoVTP&8]&r "
+
+# 通用消息
+messages:
+  # 插件启用
+  plugin_enabled: "&a插件已启用"
+  plugin_disabled: "&c插件已禁用"
+
+  # 传送成功
+  teleport_success: "&a传送成功!"
+  teleport_to_player: "&a你已传送到 &e%target%"
+  player_summoned: "&a你已召唤 &e%target% &a到你身边"
+
+  # 传送失败
+  teleport_failed: "&c传送失败: %reason%"
+  player_offline: "&c目标玩家不在线"
+  world_blocked: "&c该世界禁止传送"
+  unsafe_location: "&c无法找到安全的传送位置"
+
+  # 权限不足
+  no_permission: "&c你没有执行此操作的权限"
+
+  # 错误消息
+  internal_error: "&c发生内部错误，请联系管理员"
+
+  # 配置相关
+  config_reloaded: "&a配置已重新加载"

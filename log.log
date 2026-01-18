@@ -1,0 +1,164 @@
+[16:20:25 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:25 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:26 INFO]: [connected player] BaiMo_ (/120.235.160.54:49721): kicked from server lobby: The resource pack is not ready yet.
+[16:20:26 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:26 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:26 INFO]: [connected player] BaiMo_ (/120.235.160.54:49721) has disconnected: 您的连接发生内部错误。
+[16:20:26 ERROR]: [connected player] BaiMo_ (/120.235.160.54:49721): exception encountered in com.velocitypowered.proxy.connection.client.ClientPlaySessionHandler@3
+6396ce2
+io.netty.handler.codec.EncoderException: java.lang.IllegalArgumentException: No adapter found for protocol version 1.21.7
+        at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:125) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:827) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:752) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueOutboundHandler.releaseQueue(PlayPacketQueueOutboundHandler.java:92) ~[zCore.jar:3.4.0-SNAPSHOT (
+git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueOutboundHandler.handlerRemoved(PlayPacketQueueOutboundHandler.java:84) ~[zCore.jar:3.4.0-SNAPSHOT
+ (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.callHandlerRemoved(AbstractChannelHandlerContext.java:1007) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)
+]
+        at io.netty.channel.DefaultChannelPipeline.callHandlerRemoved0(DefaultChannelPipeline.java:586) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.remove(DefaultChannelPipeline.java:426) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.remove(DefaultChannelPipeline.java:372) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.setState(MinecraftConnection.java:395) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.setActiveSessionHandler(MinecraftConnection.java:469) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b
+557)]
+        at com.velocitypowered.proxy.connection.client.ClientConfigSessionHandler.handle(ClientConfigSessionHandler.java:116) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f7
+00-b557)]
+        at com.velocitypowered.proxy.protocol.packet.config.FinishedUpdatePacket.handle(FinishedUpdatePacket.java:50) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)
+]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.channelRead(MinecraftConnection.java:155) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.ChannelInboundHandlerAdapter.channelRead(ChannelInboundHandlerAdapter.java:93) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at top.brmc.brpay.listener.PacketListener$1.channelRead(PacketListener.java:63) ~[?:?]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueInboundHandler.channelRead(PlayPacketQueueInboundHandler.java:62) ~[zCore.jar:3.4.0-SNAPSHOT (git
+-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftDecoder.tryDecode(MinecraftDecoder.java:91) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftDecoder.channelRead(MinecraftDecoder.java:60) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:168) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalArgumentException: No adapter found for protocol version 1.21.7
+        at net.william278.velocitab.packet.ScoreboardManager.lambda$getPacketAdapter$1(ScoreboardManager.java:78) ~[?:?]
+        at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+        at net.william278.velocitab.packet.ScoreboardManager.getPacketAdapter(ScoreboardManager.java:78) ~[?:?]
+        at net.william278.velocitab.packet.UpdateTeamsPacket.encode(UpdateTeamsPacket.java:213) ~[?:?]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftEncoder.encode(MinecraftEncoder.java:54) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftEncoder.encode(MinecraftEncoder.java:32) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        ... 50 more
+[16:20:26 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:27 INFO] [velocitab]: Player BaiMo_ was not removed from the tab list, removing now.
+[16:20:33 WARN] [drcomovtp]: Transfer timed out: TransferContext{requestId=419ea8b0-3fe9-46e5-91e6-93ca981b0973, action=TP_ADMIN_TO_TARGET, admin=BaiMo_, target=The
+Magic_Star, state=TELEPORTING}
+[16:20:34 INFO]: [connected player] BaiMo_ (/120.235.160.54:49780) has connected
+[16:20:34 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:35 INFO]: [connected player] BaiMo_ (/120.235.160.54:49780): kicked from server lobby: The resource pack is not ready yet.
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:35 INFO]: [connected player] BaiMo_ (/120.235.160.54:49780): kicked from server lobby: The resource pack is not ready yet.
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:35 INFO]: [connected player] BaiMo_ (/120.235.160.54:49780): kicked from server lobby: The resource pack is not ready yet.
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:35 INFO]: [server connection] BaiMo_ -> lobby has connected
+[16:20:36 INFO]: [connected player] BaiMo_ (/120.235.160.54:49780) has disconnected: 您的连接发生内部错误。
+[16:20:36 ERROR]: [connected player] BaiMo_ (/120.235.160.54:49780): exception encountered in com.velocitypowered.proxy.connection.client.ClientPlaySessionHandler@4
+83b6431
+io.netty.handler.codec.EncoderException: java.lang.IllegalArgumentException: No adapter found for protocol version 1.21.7
+        at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:125) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:827) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.write(AbstractChannelHandlerContext.java:752) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueOutboundHandler.releaseQueue(PlayPacketQueueOutboundHandler.java:92) ~[zCore.jar:3.4.0-SNAPSHOT (
+git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueOutboundHandler.handlerRemoved(PlayPacketQueueOutboundHandler.java:84) ~[zCore.jar:3.4.0-SNAPSHOT
+ (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.callHandlerRemoved(AbstractChannelHandlerContext.java:1007) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)
+]
+        at io.netty.channel.DefaultChannelPipeline.callHandlerRemoved0(DefaultChannelPipeline.java:586) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.remove(DefaultChannelPipeline.java:426) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.remove(DefaultChannelPipeline.java:372) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.setState(MinecraftConnection.java:395) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.setActiveSessionHandler(MinecraftConnection.java:469) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b
+557)]
+        at com.velocitypowered.proxy.connection.client.ClientConfigSessionHandler.handle(ClientConfigSessionHandler.java:116) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f7
+00-b557)]
+        at com.velocitypowered.proxy.protocol.packet.config.FinishedUpdatePacket.handle(FinishedUpdatePacket.java:50) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)
+]
+        at com.velocitypowered.proxy.connection.MinecraftConnection.channelRead(MinecraftConnection.java:155) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.ChannelInboundHandlerAdapter.channelRead(ChannelInboundHandlerAdapter.java:93) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at top.brmc.brpay.listener.PacketListener$1.channelRead(PacketListener.java:63) ~[?:?]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.PlayPacketQueueInboundHandler.channelRead(PlayPacketQueueInboundHandler.java:62) ~[zCore.jar:3.4.0-SNAPSHOT (git
+-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftDecoder.tryDecode(MinecraftDecoder.java:91) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftDecoder.channelRead(MinecraftDecoder.java:60) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:168) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalArgumentException: No adapter found for protocol version 1.21.7
+        at net.william278.velocitab.packet.ScoreboardManager.lambda$getPacketAdapter$1(ScoreboardManager.java:78) ~[?:?]
+        at java.base/java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+        at net.william278.velocitab.packet.ScoreboardManager.getPacketAdapter(ScoreboardManager.java:78) ~[?:?]
+        at net.william278.velocitab.packet.UpdateTeamsPacket.encode(UpdateTeamsPacket.java:213) ~[?:?]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftEncoder.encode(MinecraftEncoder.java:54) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at com.velocitypowered.proxy.protocol.netty.MinecraftEncoder.encode(MinecraftEncoder.java:32) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        at io.netty.handler.codec.MessageToByteEncoder.write(MessageToByteEncoder.java:107) ~[zCore.jar:3.4.0-SNAPSHOT (git-a046f700-b557)]
+        ... 50 more
+[16:20:36 INFO]: [server connection] BaiMo_ -> lobby has disconnected
+[16:20:36 INFO]: [connected player] GlittleStone (/218.72.158.81:30476) has disconne

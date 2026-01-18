@@ -1,0 +1,67 @@
+# DrcomoVTPBridge 配置文件
+# 跨服传送桥接插件 - Bukkit 端
+
+# 调试配置
+debug:
+  # 日志级别: DEBUG, INFO, WARN, ERROR, NONE
+  level: INFO
+
+# 安全配置
+security:
+  # HMAC-SHA256 密钥 (64 个十六进制字符 = 32 字节)
+  # 重要: 此密钥必须与 Velocity 端配置完全一致
+  # 生产环境请务必更改此默认值!
+  hmac_secret_hex: "0000000000000000000000000000000000000000000000000000000000000000"
+
+  # 时间戳有效窗口 (毫秒)
+  # 请求时间戳必须在 [当前时间 - window, 当前时间 + window] 范围内
+  timestamp_window_ms: 10000
+
+  # Nonce 缓存容量 (防重放攻击)
+  # LRU 缓存，超出容量后自动移除最旧的条目
+  nonce_cache_size: 5000
+
+# 安全传送配置
+safe_teleport:
+  # 是否启用安全传送 (自动寻找安全落点)
+  enabled: true
+
+  # 初始搜索半径 (方块)
+  radius: 2
+
+  # 最大搜索半径 (方块)
+  max_radius: 6
+
+  # 搜索策略
+  # NEAR_TARGET: 从目标位置向外扩散搜索最近的安全点
+  # HIGHEST: 搜索附近最高的安全点
+  strategy: "NEAR_TARGET"
+
+# 传送限制配置
+restrictions:
+  # 禁止传送的世界列表 (留空表示允许所有世界)
+  blocked_worlds: []
+
+  # 是否启用区域保护检查 (需要 WorldGuard 等插件)
+  blocked_regions_enabled: false
+
+# 审计日志配置
+audit:
+  # 是否启用审计日志
+  enabled: false
+
+  # 审计日志文件路径 (相对于插件数据目录)
+  file: "logs/drcomovtp_audit.log"
+
+# PlaceholderAPI 占位符配置
+placeholders:
+  # 是否注册 PlaceholderAPI 扩展
+  enabled: true
+
+  # 占位符扩展 ID (如: %drcomovtp_state%)
+  expansion_id: "drcomovtp"
+
+  # 占位符键名
+  state_key: "state"              # %drcomovtp_state%
+  last_result_key: "last_result"  # %drcomovtp_last_result%
+  last_target_key: "last_target"  # %drcomovtp_last_target%

@@ -1,0 +1,9 @@
+{
+  "id": "drcomovtp",
+  "name": "DrcomoVTP",
+  "version": "${project.version}",
+  "description": "Cross-server teleport plugin for Velocity proxy",
+  "authors": ["Drcomo"],
+  "main": "cn.drcomo.vtp.DrcomoVTP",
+  "dependencies": []
+}

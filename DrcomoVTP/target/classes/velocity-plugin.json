@@ -1,0 +1,1 @@
+{"id":"drcomovtp","name":"DrcomoVTP","version":"1.0.0","description":"Cross-server teleport plugin for Velocity proxy","authors":["Drcomo"],"dependencies":[],"main":"cn.drcomo.vtp.DrcomoVTP"}
