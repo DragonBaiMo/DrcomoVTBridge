@@ -8,6 +8,7 @@ command:
   no_permission: "<red>You don't have permission to use this command.</red>"
   player_only: "<red>This command can only be used by players.</red>"
   usage: "<gray>Usage: <yellow>/drcomovtp <tp|here|where|reload|debug></yellow></gray>"
+  usage_t: "<gray>Usage: <yellow>/t <player></yellow></gray>"
   unknown_subcommand: "<red>Unknown subcommand: <white>{0}</white></red>"
 
 # Player messages

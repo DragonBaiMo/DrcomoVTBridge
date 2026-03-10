@@ -135,6 +135,15 @@ public class DrcomoVTP {
                 command
         );
 
+        // Register /t shortcut for quick teleport
+        BrigadierCommand tpShortcut = VtpCommand.createTpShortcut(this);
+        commandManager.register(
+                commandManager.metaBuilder("t")
+                        .plugin(this)
+                        .build(),
+                tpShortcut
+        );
+
         logger.info("Commands registered.");
     }
 

@@ -389,6 +389,25 @@ public class VtpCommand {
     }
 
     /**
+     * Create shortcut command /t <player> for quick teleport
+     * @param plugin the plugin instance
+     * @return the configured BrigadierCommand
+     */
+    public static BrigadierCommand createTpShortcut(DrcomoVTP plugin) {
+        LiteralCommandNode<CommandSource> node = LiteralArgumentBuilder
+                .<CommandSource>literal("t")
+                .then(RequiredArgumentBuilder.<CommandSource, String>argument("player", StringArgumentType.word())
+                        .suggests(new CompletionProvider(plugin))
+                        .executes(ctx -> executeTp(ctx, plugin)))
+                .executes(ctx -> {
+                    ctx.getSource().sendMessage(plugin.getLangManager().get("command.usage_t"));
+                    return Command.SINGLE_SUCCESS;
+                })
+                .build();
+        return new BrigadierCommand(node);
+    }
+
+    /**
      * Check if a player is protected from being targeted
      */
     private static boolean isProtected(Player target, DrcomoVTP plugin) {
